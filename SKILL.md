@@ -6,6 +6,11 @@ summary: TikTok时间数据所需的公开数据（只读）：关键词搜索�
 description: "TikTok时间数据只读技能：关键词搜视频、博主作品、视频评论，输出 JSON，不登录不发布。触发词：TikTok、tiktok、抖音国际版、TikTok搜索、TikTok评论、TikTok博主。用户要查 TikTok 视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.5
+display_name: "TikTok时间数据｜时间筛选·时间范围·时长字段·按需取回"
+display_name_en: "TikTok Duration"
+description_zh: "TikTok时间数据只读技能：按关键词或链接取回TikTok公开视频和评论，输出多语言结构化 JSON，不登录不发布。关键词搜索支持 --time 时间范围筛选（0 全部 / 1 近 1 日 / 7 近 7 日 / 30 近 1 月 / 90 近 3 月 / 180 近 6 月）与 --sort 相关度/最多点赞（搜索无按最新发布排序），结果含 create_time 与 duration 时长字段；按主页链接或 sec_uid 取博主作品，含 video_duration、music_duration；按视频链接取评论文本。适用于按时间与时长维度整理选题、竞品监控、KOL 筛选、评论舆情。需配置 GUAIKEI_API_TOKEN；包月上限搜索/作品 ≤30、评论 ≤40，超限返回 PLAN_LIMIT（勿同参重试）。仅公开数据，不采私信与非公开联系方式，不自动更新。触发词：TikTok时间数据、TikTok时间筛选、TikTok发布时间、tiktok duration、tiktok time filter。"
+description_en: "Read-only TikTok time-data skill: retrieve public videos and comments as multilingual structured JSON, no login or posting. Keyword search supports --time filters (0 any / 1 last day / 7 last 7 days / 30 last month / 90 last 3 months / 180 last 6 months) and --sort relevance or most-liked (no newest-first sort for search), with create_time and duration fields; fetch creator posts by profile URL or sec_uid with video_duration and music_duration; fetch comments by video URL. Use it for time- and duration-based topic research, competitor monitoring, KOL screening and comment analysis. Requires GUAIKEI_API_TOKEN. Monthly plan caps: search/posts 30, comments 40; exceeding returns PLAN_LIMIT (do not retry with the same parameters). Public data only; no private contact info, no auto-refresh."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
